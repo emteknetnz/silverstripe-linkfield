@@ -1,0 +1,12 @@
+---
+Name: linkfield-rest-admin
+---
+SilverStripe\Admin\Api\ResourceRegistry:
+  served_classes:
+    - class: SilverStripe\LinkField\Models\Link
+      module: linkfield
+      name: links
+      permission: CMS_ACCESS_CMSMain
+SilverStripe\LinkField\Form\LinkField:
+  extensions:
+    - SilverStripe\LinkField\Api\LinkFieldCandidatesExtension
