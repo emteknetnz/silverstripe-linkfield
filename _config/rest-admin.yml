@@ -10,3 +10,6 @@ SilverStripe\Admin\Api\ResourceRegistry:
 SilverStripe\LinkField\Form\LinkField:
   extensions:
     - SilverStripe\LinkField\Api\LinkFieldCandidatesExtension
+SilverStripe\Admin\Api\RecordWriter:
+  extensions:
+    - SilverStripe\LinkField\Api\LinkReferencer
