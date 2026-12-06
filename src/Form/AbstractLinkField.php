@@ -7,6 +7,7 @@ use DNADesign\Elemental\Forms\EditFormFactory;
 use DNADesign\Elemental\Models\BaseElement;
 use InvalidArgumentException;
 use LogicException;
+use SilverStripe\Admin\ComponentRegistry;
 use SilverStripe\Core\Config\Config;
 use SilverStripe\Core\Injector\Injector;
 use SilverStripe\Forms\FieldList;
@@ -88,7 +89,12 @@ abstract class AbstractLinkField extends FormField
                 'priority' => $class::config()->get('menu_priority'),
                 'icon' => $class::config()->get('icon'),
                 'allowed' => $allowed,
+                'className' => $class,
             ];
+            $componentFile = ComponentRegistry::singleton()->resolveClass($class);
+            if ($componentFile) {
+                $typesList[$key]['componentFile'] = $componentFile;
+            }
         }
         uasort($typesList, function ($a, $b) {
             return $a['priority'] - $b['priority'];

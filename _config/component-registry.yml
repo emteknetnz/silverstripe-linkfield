@@ -1,0 +1,18 @@
+---
+Name: linkfield-component-registry
+---
+SilverStripe\Admin\ComponentRegistry:
+  SilverStripe\LinkField\Form\LinkField:
+    component: 'silverstripe/linkfield:client/dist/esm/LinkField.js'
+  SilverStripe\LinkField\Form\MultiLinkField:
+    component: 'silverstripe/linkfield:client/dist/esm/LinkField.js'
+  SilverStripe\LinkField\Models\SiteTreeLink:
+    component: 'silverstripe/linkfield:client/dist/esm/LinkSummary.js'
+  SilverStripe\LinkField\Models\ExternalLink:
+    component: 'silverstripe/linkfield:client/dist/esm/LinkSummary.js'
+  SilverStripe\LinkField\Models\PhoneLink:
+    component: 'silverstripe/linkfield:client/dist/esm/LinkSummary.js'
+  SilverStripe\LinkField\Models\FileLink:
+    component: 'silverstripe/linkfield:client/dist/esm/LinkSummary.js'
+  SilverStripe\LinkField\Models\EmailLink:
+    component: 'silverstripe/linkfield:client/dist/esm/EmailLinkSummary.js'
