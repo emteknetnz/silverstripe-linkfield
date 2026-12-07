@@ -32,7 +32,7 @@ const NewLinkForm = ({ className, onCreated }) => {
   const schemaUrl = `${LINKS_URL}/new/schema?context[class]=${encodeURIComponent(className)}`;
   const { data, isLoading, error } = useQuery({
     queryKey: ['link-schema', className],
-    queryFn: () => callApi('GET', schemaUrl, undefined, { 'X-Formschema-Request': 'schema,state' }),
+    queryFn: () => callApi('GET', schemaUrl),
     structuralSharing: false,
   });
   const defaultValues = useMemo(
